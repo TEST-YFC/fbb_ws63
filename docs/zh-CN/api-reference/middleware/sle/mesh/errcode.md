@@ -1,0 +1,63 @@
+# SLE Mesh Errcode
+
+SLE Mesh Errcode 模块定义了 SLE Mesh 协议栈的错误码区间与错误码枚举，覆盖参数校验、初始化状态、内存分配、传输通道与访问权限等场景的执行结果。
+
+**模块公共头文件**
+
+```c
+#include "include/middleware/services/bts/sle_mesh/sle_mesh_errcode.h"
+```
+
+## Enumerations
+
+### errcode_sle_mesh_t <a id="enum_errcode_sle_mesh_t"></a>
+
+```c
+typedef enum {
+    ERRCODE_SLE_MESH_SUCCESS = 0,
+    ERRCODE_SLE_MESH_PARAM_ERR = ERRCODE_SLE_MESH_BASE,
+    ERRCODE_SLE_MESH_UNSUPPORTED,
+    ERRCODE_SLE_MESH_INITIALIZED,
+    ERRCODE_SLE_MESH_UNINITIALIZED,
+    ERRCODE_SLE_MESH_EXCEEDS_MAX_LEN,
+    ERRCODE_SLE_MESH_STATUS_ERR,
+    ERRCODE_SLE_MESH_ITEM_NOT_FOUND,
+    ERRCODE_SLE_MESH_MALLOC_FAILED,
+    ERRCODE_SLE_MESH_MEMCPY_FAILED,
+    ERRCODE_SLE_MESH_ACCESS_DENIED,
+    ERRCODE_SLE_MESH_TRANS_BUSY,
+    ERRCODE_SLE_MESH_MAX = ERRCODE_SLE_MESH_END,
+    ERRCODE_SLE_MESH_FAIL = 0xFFFFFFFF
+} errcode_sle_mesh_t;
+```
+
+| 枚举成员 | 取值 | 描述 |
+| ------- | ---- | ---- |
+| ERRCODE_SLE_MESH_SUCCESS | 0 | 执行成功 |
+| ERRCODE_SLE_MESH_PARAM_ERR | 0x8000F000 | 参数错误 |
+| ERRCODE_SLE_MESH_UNSUPPORTED | 0x8000F001 | 功能不支持 |
+| ERRCODE_SLE_MESH_INITIALIZED | 0x8000F002 | 已经初始化 |
+| ERRCODE_SLE_MESH_UNINITIALIZED | 0x8000F003 | 未初始化 |
+| ERRCODE_SLE_MESH_EXCEEDS_MAX_LEN | 0x8000F004 | 超出最大长度 |
+| ERRCODE_SLE_MESH_STATUS_ERR | 0x8000F005 | 状态错误 |
+| ERRCODE_SLE_MESH_ITEM_NOT_FOUND | 0x8000F006 | MESH结点未找到 |
+| ERRCODE_SLE_MESH_MALLOC_FAILED | 0x8000F007 | 堆内存申请失败 |
+| ERRCODE_SLE_MESH_MEMCPY_FAILED | 0x8000F008 | 拷贝内存失败 |
+| ERRCODE_SLE_MESH_ACCESS_DENIED | 0x8000F009 | 拒绝访问，角色非法 |
+| ERRCODE_SLE_MESH_TRANS_BUSY | 0x8000F00A | 传输通道繁忙 |
+| ERRCODE_SLE_MESH_MAX | 0x8000F0FF | 错误码结束边界 |
+| ERRCODE_SLE_MESH_FAIL | 0xFFFFFFFF | 执行失败 |
+
+## Macros
+
+### ERRCODE_SLE_MESH_BASE <a id="ERRCODE_SLE_MESH_BASE"></a>
+
+```c
+#define ERRCODE_SLE_MESH_BASE 0x8000F000
+```
+
+### ERRCODE_SLE_MESH_END <a id="ERRCODE_SLE_MESH_END"></a>
+
+```c
+#define ERRCODE_SLE_MESH_END 0x8000F0FF
+```

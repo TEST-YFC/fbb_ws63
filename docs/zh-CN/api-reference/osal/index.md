@@ -29,6 +29,8 @@ html_theme.sidebar_secondary.remove: true
 - [Semaphore](semaphore/semaphore.md) — 信号量
 - [String](string/string.md) — 字符串操作
 - [Time](time/time.md) — 时间与定时器
+- [Kernel](kernel/index.md) — 内核基础类型与时钟接口
+- [USB](usb/index.md) — USB 驱动系统适配
 
 ```{toctree}
 :hidden:
@@ -50,5 +52,7 @@ Proc <proc/proc>
 Schedule <schedule/index>
 Semaphore <semaphore/semaphore>
 String <string/string>
+Kernel <kernel/index>
+USB <usb/index>
 Time <time/time>
 ```
