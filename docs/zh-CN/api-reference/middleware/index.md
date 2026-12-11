@@ -10,6 +10,7 @@ html_theme.sidebar_secondary.remove: true
 - [SLP (SparkLink Positioning)](slp/slp.md) — 低功耗定位
 - [Wi-Fi](wifi/index.md) — Wi-Fi 协议栈
 - [Utils](utils/index.md) — AT / NV (Non-Volatile) / Partition / CRC (Cyclic Redundancy Check) / Upgrade / DFX (Diagnostic & Feedback)
+- [MbedTLS 加固适配](mbedtls/index.md) — mbedtls 密码库硬件加固实现
 
 ```{toctree}
 :hidden:
@@ -21,5 +22,6 @@ Radar <radar/index>
 SLE <sle/index>
 SLP <slp/slp>
 Wi-Fi <wifi/index>
+MbedTLS <mbedtls/index>
 Utils <utils/index>
 ```

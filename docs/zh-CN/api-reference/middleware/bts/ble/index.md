@@ -15,6 +15,10 @@ BLE (Bluetooth Low Energy) 是 WS63 的低功耗蓝牙协议栈 API，基于 GAT
 - [GATT Client](gatt/client/client.md) — 主动读写、订阅通知
 - [GATT Server](gatt/server/server.md) — 注册服务、响应读写
 
+## 组网
+
+- [BLE Mesh](mesh/index.md) — 协议栈使能、配置、消息、心跳、模型、配网与密钥安全
+
 ## 工厂模式
 
 - [Factory](factory/factory.md) — 创建和管理 BLE 协议栈实例
@@ -27,4 +31,5 @@ BLE (Bluetooth Low Energy) 是 WS63 的低功耗蓝牙协议栈 API，基于 GAT
 Factory <factory/factory>
 GAP <gap/gap>
 GATT <gatt/index>
+Mesh <mesh/index>
 ```

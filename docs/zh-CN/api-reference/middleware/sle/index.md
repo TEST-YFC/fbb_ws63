@@ -23,9 +23,14 @@ SLE (SparkLink Low Energy) 是星闪低功耗接入技术的协议栈 API，提�
 - [Low Latency](service/low_latency/low_latency.md) — 低延迟传输（125Hz~8KHz）
 - [OTA (Over-The-Air)](service/ota/ota.md) — 星闪 OTA 升级
 
+## C 帧网络
+
+- [C Frame](c_frame.md) — C 帧网络组网与数据传输
+
 ## 组网
 
 - [CHBA (Converged Host Bus Adapter)](chba/chba.md) — 全屋智能 CHBA  IP (Internet Protocol) 组网
+- [Mesh](mesh/index.md) — SLE Mesh 组网：系统、设备、网络、路由、场景、服务、传输与升级
 
 ```{toctree}
 :hidden:
@@ -33,7 +38,9 @@ SLE (SparkLink Low Energy) 是星闪低功耗接入技术的协议栈 API，提�
 :maxdepth: 1
 
 CHBA <chba/chba>
+C Frame <c_frame>
 Connection <connection/connection>
 Service <service/index>
+Mesh <mesh/index>
 SSAP <ssap/index>
 ```

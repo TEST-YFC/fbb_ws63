@@ -740,7 +740,7 @@ typedef struct dma_ch_user_memory_config {
 | ------- | ------- | ---- |
 | src | uint32_t | 传输源地址 |
 | dest | uint32_t | 传输目的地址 |
-| transfer_num | uint16_t | 传输数据量 |
+| transfer_num | uint16_t | 传输数据量，不可为0 |
 | priority | uint8_t | 传输通道优先级（最低为0，最高为3） |
 | width | uint8_t | 传输数据宽度：0-1字节，1-2字节，2-4字节 |
 
@@ -771,7 +771,7 @@ typedef struct dma_ch_user_peripheral_config {
 | ------- | ------- | ---- |
 | src | uint32_t | 传输源地址 |
 | dest | uint32_t | 传输目的地址 |
-| transfer_num | uint16_t | 传输数据量 |
+| transfer_num | uint16_t | 传输数据量，DMA流控模式（trans_type取值0-3）下不可为0 |
 | src_handshaking | uint16_t | 源端硬件握手号，参考hal_dma_handshaking_source_t |
 | dest_handshaking | uint16_t | 目的端硬件握手号，参考hal_dma_handshaking_source_t |
 | trans_type | uint8_t | 传输类型：0-内存到内存(DMA流控)，1-内存到外设(DMA流控)，2-外设到内存(DMA流控)，3-外设到外设(DMA流控)，4-外设到内存(外设流控)，5-外设到外设(源端外设流控)，6-内存到外设(外设流控)，7-外设到外设(目的端外设流控) |
