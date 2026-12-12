@@ -5,6 +5,7 @@
 ## 指南
 
 - [Matter 用户指南](matter/index.md)
+- [SLE Mesh 开发指南](sle-mesh/index.md)
 
 ```{toctree}
 :hidden:
@@ -12,4 +13,5 @@
 :maxdepth: 1
 
 Matter <matter/index>
+SLE Mesh <sle-mesh/index>
 ```
