@@ -18,7 +18,7 @@ html_theme.sidebar_secondary.remove: true
 
     ---
 
-    Matter 等连接协议的开发指南。
+    Matter、SLE Mesh 等连接协议的开发指南。
 
 -   [**网络协议**](network/index.md)
 
