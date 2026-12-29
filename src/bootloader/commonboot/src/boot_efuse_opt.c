@@ -72,7 +72,13 @@ static uint32_t efuse_cfg_verify(uintptr_t file_addr, uint32_t file_len)
         return ERRCODE_FAIL;
     }
 
-    if (header->number > (EFUSE_IDX_MAX)) {
+    if (header->stru_size < sizeof(efuse_config_header) || header->stru_size > file_len) {
+        boot_msg0("invalid stru_size!!!");
+        return ERRCODE_FAIL;
+    }
+
+    if (header->number > (EFUSE_IDX_MAX) ||
+        header->number > ((file_len - header->stru_size) / sizeof(efuse_config_item))) {
         boot_msg0("exceed efuse index!!!");
         return ERRCODE_FAIL;
     }
@@ -113,11 +119,29 @@ static uint32_t efuse_burn(uintptr_t file_addr, uint32_t file_len)
         return ERRCODE_FAIL;
     }
     efuse_config_header *header = (efuse_config_header *)file_addr;
+    uintptr_t file_end = file_addr + file_len;
     efuse_config_item *item = (efuse_config_item *)(file_addr + header->stru_size);
     for (uint8_t i = 0; i < header->number; i++) {
-        if (item == NULL) {
+        if (((uintptr_t)item + sizeof(efuse_config_item)) > file_end) {
+            boot_msg0("efuse item header out of file range!!!");
             return ERRCODE_FAIL;
         }
+
+        if (item->stru_size < sizeof(efuse_config_item)) {
+            boot_msg0("efuse item stru_size invalid!!!");
+            return ERRCODE_FAIL;
+        }
+
+        if (((uintptr_t)item + item->stru_size + item->value_len) > file_end) {
+            boot_msg0("efuse item value out of file range!!!");
+            return ERRCODE_FAIL;
+        }
+
+        if ((((uint32_t)item->bit_width + 0x7) >> THREE_BITS_OFFSET) > item->value_len) {
+            boot_msg0("efuse value length incalid!!!");
+            return ERRCODE_FAIL;
+        }
+
         ret = efuse_write_bits(item->start_bit, item->bit_width, item->value);
         if (ret != ERRCODE_SUCC) {
             boot_msg1("efuse write error, index:", i);
