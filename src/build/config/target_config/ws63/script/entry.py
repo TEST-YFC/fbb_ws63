@@ -144,7 +144,7 @@ def do_cmd(target_name: str, hook_name: str, env: Dict[str, Any])->bool:
         if os.path.exists(os.path.join(root_path, \
             'drivers/chips/ws63/rom/rom_boot/drivers/drivers/hal/security_unified/hal_cipher/pke/rom_lib.c')):
             print("generate pke_rom_bin ing...")
-            errcode = exec_shell(['sh', gen_pke_rom_bin_sh, root_path], None, True)
+            errcode = exec_shell(['bash', gen_pke_rom_bin_sh, root_path], None, True)
             if errcode != 0:
                 print("generate pke_rom_bin failed!")
                 return False
@@ -167,7 +167,7 @@ def do_cmd(target_name: str, hook_name: str, env: Dict[str, Any])->bool:
         else:
             rom_in_one = os.path.join(SCRIPT_DIR, 'rom_in_one.sh')
             print("generate rom_in_one ing...")
-            errcode = exec_shell(['sh', rom_in_one, root_path, env.get('bin_name')], None, True)
+            errcode = exec_shell(['bash', rom_in_one, root_path, env.get('bin_name')], None, True)
 
         if errcode != 0:
             print("generate rom_in_one failed!")
