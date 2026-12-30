@@ -204,7 +204,9 @@ static uint32_t loader_frame_head_rx(uart_ctx *ctx)
             continue;
         } else {
             payload[ctx->status] = ch;
-            if (ctx->status >= CMD_RX_STATUS_WAIT_START_1 && (head->packet_size > UART_PACKET_PAYLOAD_MAX)) {
+            if (ctx->status >= CMD_RX_STATUS_WAIT_SIZE_1 &&
+                ((head->packet_size > UART_PACKET_PAYLOAD_MAX + sizeof(packet_data_head) + CHECKSUM_SIZE) ||
+                 head->packet_size < sizeof(packet_data_head) + CHECKSUM_SIZE)) {
                 reset_flag = true;
                 continue;
             }
