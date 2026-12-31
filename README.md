@@ -28,8 +28,8 @@
 
 |      硬件资料      | 介绍                                                   | 购买链接二维码   |
 | :------------: | :----------------------------------------------------------: | :-----------: |
-| [购买链接](https://www.ickey.cn/detail/1003001013187550/Q353333N1100.html) |                    云汉芯城的WS63芯片，采用WS63解决方案                    | <img src="vendor/HiHope_NearLink_DK_WS63E_V03/doc/media/readme/image-20250625161256895.png" alt="image-20250625161256895" style="zoom:50%;" /> |
-| [购买链接](https://www.ickey.cn/detail/1003001013187551/Q353333N1100E.html) |              云汉芯城的WS63E芯片，采用WS63E解决方案 | <img src="vendor/HiHope_NearLink_DK_WS63E_V03/doc/media/readme/image-20250625161256895.png" alt="image-20250625161256895" style="zoom:50%;" /> |
+| [WS63Q261 购买链接](https://www.ickey.cn/detail/1003001028609013/WS63Q261.html) | 云汉芯城的 WS63 芯片 | <img src="docs/assets/images/ickey-ws63.png" alt="WS63 购买二维码" width="164" /> |
+| [WS63EQ261 购买链接](https://www.ickey.cn/detail/1003001028608925/WS63EQ261.html) | 云汉芯城的 WS63E 芯片 | <img src="docs/assets/images/ickey-ws63e.png" alt="WS63E 购买二维码" width="164" /> |
 | [模组：购买链接](https://gitee.com/link?target=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D821194904380) |     深圳四博智联科技有限公司的星闪模组，采用WS63解决方案，支持WiFi6，硬件无天线、邮票孔     |                                                              |
 | [模组：购买链接](https://gitee.com/link?target=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D823544936579) |          深圳四博智联科技有限公司的星闪模组，采用WS63解决方案，支持星闪WiFi6模组，硬件支持板载天线和外置天线          |                                                              |
 | [模组：购买链接](https://gitee.com/link?target=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D820900594332) |          深圳四博智联科技有限公司的星闪模组，采用WS63解决方案，硬件支持板载天线和外置天线          |                                                              |
